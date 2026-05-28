@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0a0a0f"/>
+  <rect x="40" y="40" width="432" height="432" rx="60" fill="#12121a"/>
+  <circle cx="256" cy="220" r="120" fill="#e50914" opacity="0.9"/>
+  <polygon points="220,170 220,270 320,220" fill="white"/>
+  <text x="256" y="400" font-size="55" font-family="Arial,sans-serif" text-anchor="middle" fill="#e5e7eb" font-weight="bold">EntHub</text>
+</svg>
